@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Kopvlucht</title>
+<link rel="icon" href="data:image/jpeg;base64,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">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:linear-gradient(#1d2b4a,#c9784a);touch-action:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+body{display:flex;align-items:center;justify-content:center}
+canvas{display:block;border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.45);cursor:pointer}
+</style>
+</head>
+<body>
+<canvas id="c" aria-label="Kopvlucht: tik of druk op spatie om te vliegen"></canvas>
+<script>
+const HEAD_SRC = "data:image/jpeg;base64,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";
+const W = 420, H = 720, GROUND = H - 90, HORIZON = Math.round(H * 0.56), TW = 72;
+const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+let scale = 1;
+function resize() {
+const s = Math.min((innerWidth - 24) / W, (innerHeight - 24) / H);
+const dpr = Math.min(window.devicePixelRatio || 1, 2);
+cv.style.width = (W * s) + 'px'; cv.style.height = (H * s) + 'px';
+cv.width = Math.round(W * s * dpr); cv.height = Math.round(H * s * dpr);
+scale = s * dpr;
+}
+addEventListener('resize', resize); resize();
+const head = new Image(); let headReady = false;
+head.onload = () => headReady = true; head.src = HEAD_SRC;
+const rand = (a, b) => a + Math.random() * (b - a);
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+function rr(x, y, w, h, r) {
+ctx.beginPath();
+ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r);
+ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); ctx.fill();
+}
+// Teken zijn hoofd. o: h, rot, fx, fy, sx, sy, a, shades
+function drawHead(x, y, w, o = {}) {
+if (!headReady) return;
+const h = o.h || w * 1.4;
+ctx.save(); ctx.translate(x, y);
+if (o.rot) ctx.rotate(o.rot);
+ctx.scale((o.fx ? -1 : 1) * (o.sx || 1), (o.fy ? -1 : 1) * (o.sy || 1));
+if (o.a !== undefined) ctx.globalAlpha *= o.a;
+ctx.save(); ctx.beginPath(); ctx.ellipse(0, 0, w / 2 - 0.5, h / 2 - 0.5, 0, 0, 7); ctx.clip();
+ctx.drawImage(head, -w / 2, -h / 2, w, h);
+ctx.restore();
+if (o.shades) {
+const ey = h * 0.045;
+ctx.fillStyle = '#111';
+rr(-w * 0.36, ey - h * 0.055, w * 0.34, h * 0.11, w * 0.06);
+rr(w * 0.04, ey - h * 0.055, w * 0.34, h * 0.11, w * 0.06);
+ctx.fillRect(-w * 0.04, ey - h * 0.03, w * 0.1, h * 0.02);
+ctx.fillStyle = 'rgba(255,255,255,.55)';
+ctx.fillRect(-w * 0.3, ey - h * 0.035, w * 0.08, h * 0.02);
+ctx.fillRect(w * 0.1, ey - h * 0.035, w * 0.08, h * 0.02);
+}
+ctx.restore();
+}
+function txt(s, x, y, size, col, align = 'center') {
+ctx.font = `900 ${size}px "Arial Black", Impact, system-ui, sans-serif`;
+ctx.textAlign = align; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+ctx.lineWidth = Math.max(3, size * 0.16); ctx.strokeStyle = '#2a1838';
+ctx.strokeText(s, x, y); ctx.fillStyle = col; ctx.fillText(s, x, y);
+}
+const SCORE_LINES = ['Kop op!', 'Hoofdzaak!', 'Koppie koppie!', 'Wat een kop!', 'Hoofdrol!', 'Strak koppie!', 'Kopstuk!', 'Bolletje!'];
+const DEATH_LINES = ["Au, m'n kop!", 'Kopstoot!', 'Hoofdpijn...', 'Kop in het zand', 'Koppen dicht!', 'Platte kop', 'BONK.', 'Dat deed pijn'];
+function rankLine(s) {
+if (s === 0) return 'Nul. De meeuwen lachen je uit.';
+if (s < 5) return 'Beginnerskop';
+if (s < 10) return 'Aardig koppie';
+if (s < 20) return 'Kopstuk met zonnebril';
+if (s < 40) return 'Hoofdpersoon!';
+return 'Legendarische kop';
+}
+let best = 0; try { best = +localStorage.getItem('kopvlucht-best') || 0; } catch (e) {}
+let muted = false; try { muted = localStorage.getItem('kopvlucht-mute') === '1'; } catch (e) {}
+let state = 'start', score = 0, time = 0, speed = 160, towers = [], parts = [], pops = [];
+let shake = 0, flash = 0, deadT = 0, deathLine = '', groundOff = 0, newBest = false;
+const P = { x: 120, y: H / 2, vy: 0, rot: 0, squash: 0, wing: 0, wingSpeed: 14 };
+const clouds = []; for (let i = 0; i < 5; i++) clouds.push({ x: rand(0, W), y: rand(50, 290), s: rand(.6, 1.15), v: rand(8, 20) });
+const swimmers = []; for (let i = 0; i < 3; i++) swimmers.push({ x: rand(0, W), y: rand(HORIZON + 50, GROUND - 40), ph: rand(0, 6) });
+function reset() {
+score = 0; speed = 160; towers = []; parts = []; pops = [];
+P.y = H / 2 - 40; P.vy = 0; P.rot = 0; deadT = 0; newBest = false;
+}
+function gapSize() { return Math.max(150, 205 - score * 2.2); }
+function spawnTower(x) {
+const g = gapSize(), min = 110 + g / 2, max = GROUND - 70 - g / 2;
+towers.push({ x, g, gy: rand(min, max), passed: false, wob: rand(0, 6) });
+}
+// Geluid (gemaakt in de browser, geen bestanden nodig)
+let actx = null;
+function tone(f1, f2, dur, type, vol, delay = 0) {
+if (muted) return;
+try {
+if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)();
+const t = actx.currentTime + delay, o = actx.createOscillator(), g = actx.createGain();
+o.type = type; o.frequency.setValueAtTime(f1, t); o.frequency.exponentialRampToValueAtTime(f2, t + dur);
+g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+o.connect(g); g.connect(actx.destination); o.start(t); o.stop(t + dur + .02);
+} catch (e) {}
+}
+const sfx = {
+flap() { tone(260, 620, .09, 'square', .045); },
+score() { tone(880, 880, .07, 'sine', .12); tone(1320, 1320, .12, 'sine', .1, .07); },
+hit() { tone(180, 50, .35, 'sawtooth', .15); tone(420, 300, .22, 'triangle', .13, .3); tone(330, 120, .7, 'triangle', .13, .55); },
+bonus() { [660, 830, 990, 1320].forEach((f, i) => tone(f, f, .1, 'square', .05, i * .07)); }
+};
+function flap() {
+P.vy = -430; P.squash = 1; P.wingSpeed = 42; sfx.flap();
+for (let i = 0; i < 3; i++) parts.push({ k: 'feather', x: P.x - 16, y: P.y + 8, vx: rand(-130, -40), vy: rand(-40, 80), rot: rand(0, 6), vr: rand(-6, 6), life: .7, t: 0 });
+}
+function die() {
+if (state !== 'play') return;
+state = 'dead'; deadT = 0; shake = 16; flash = 1; deathLine = pick(DEATH_LINES); sfx.hit();
+if (score > best) { best = score; newBest = true; try { localStorage.setItem('kopvlucht-best', best); } catch (e) {} }
+for (let i = 0; i < 16; i++) {
+const a = rand(0, Math.PI * 2), v = rand(150, 420);
+parts.push({ k: 'head', x: P.x, y: P.y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 150, rot: rand(0, 6), vr: rand(-10, 10), w: rand(12, 26), life: rand(1, 1.8), t: 0 });
+}
+pops.push({ x: P.x + 20, y: P.y - 50, text: 'BONK!', t: 0, size: 40, col: '#ff5a5a' });
+P.vy = -300;
+}
+function press() {
+if (state === 'start') { reset(); state = 'play'; spawnTower(W + 60); flap(); }
+else if (state === 'play') flap();
+else if (state === 'dead' && deadT > 0.7) { reset(); state = 'play'; spawnTower(W + 60); flap(); }
+}
+function toggleMute() { muted = !muted; try { localStorage.setItem('kopvlucht-mute', muted ? '1' : '0'); } catch (e) {} }
+function toLogical(e) { const r = cv.getBoundingClientRect(); return { x: (e.clientX - r.left) / r.width * W, y: (e.clientY - r.top) / r.height * H }; }
+addEventListener('pointerdown', e => {
+e.preventDefault();
+const p = toLogical(e);
+if (Math.hypot(p.x - (W - 34), p.y - 34) < 24) { toggleMute(); return; }
+press();
+}, { passive: false });
+addEventListener('keydown', e => {
+if (e.code === 'Space' || e.code === 'ArrowUp' || e.code === 'KeyW') { e.preventDefault(); if (!e.repeat) press(); }
+else if (e.code === 'KeyM') toggleMute();
+});
+function circRect(cx, cy, r, x1, y1, x2, y2) {
+const nx = clamp(cx, x1, x2), ny = clamp(cy, y1, y2);
+return (cx - nx) ** 2 + (cy - ny) ** 2 < r * r;
+}
+function update(dt) {
+time += dt;
+clouds.forEach(c => { c.x -= c.v * dt * (state === 'play' ? 2 : 1); if (c.x < -90) { c.x = W + 90; c.y = rand(50, 290); } });
+if (state !== 'dead') {
+groundOff += speed * dt;
+swimmers.forEach(s => { s.x -= speed * .25 * dt; if (s.x < -30) { s.x = W + 30; s.y = rand(HORIZON + 50, GROUND - 40); } });
+}
+P.wing += P.wingSpeed * dt; P.wingSpeed += (14 - P.wingSpeed) * Math.min(1, dt * 4);
+P.squash *= Math.pow(.002, dt);
+if (state === 'start') {
+P.y = H / 2 - 30 + Math.sin(time * 3) * 14; P.rot = Math.sin(time * 3) * .08;
+} else if (state === 'play') {
+speed = 160 + Math.min(score, 40) * 1.6;
+P.vy = Math.min(P.vy + 1500 * dt, 760); P.y += P.vy * dt;
+P.rot += (clamp(P.vy / 650, -.45, 1.3) - P.rot) * Math.min(1, dt * 10);
+if (P.y < 20) { P.y = 20; P.vy = 0; }
+for (const t of towers) {
+t.x -= speed * dt;
+if (!t.passed && t.x + TW / 2 < P.x - 20) {
+t.passed = true; score++; sfx.score();
+pops.push({ x: P.x + 30, y: P.y - 30, text: '+1', t: 0, size: 26, col: '#fff' });
+if (score % 5 === 0) {
+sfx.bonus();
+pops.push({ x: W / 2, y: H * 0.28, text: pick(SCORE_LINES), t: 0, size: 38, col: '#ffd23f', big: true });
+for (let i = 0; i < 12; i++) parts.push({ k: 'head', x: rand(0, W), y: -20, vx: rand(-40, 40), vy: rand(0, 120), rot: rand(0, 6), vr: rand(-4, 4), w: rand(14, 24), life: 2.2, t: 0 });
+}
+if (score === 10) pops.push({ x: W / 2, y: H * 0.36, text: 'Zonnebril aan!', t: 0, size: 26, col: '#fff', big: true });
+}
+}
+if (towers.length && towers[0].x < -TW) towers.shift();
+const last = towers[towers.length - 1];
+if (!last || last.x < W - 235) spawnTower(W + 60);
+const r = 20;
+for (const t of towers) {
+const l = t.x - TW / 2, rgt = t.x + TW / 2;
+if (circRect(P.x, P.y, r, l, -300, rgt, t.gy - t.g / 2) || circRect(P.x, P.y, r, l, t.gy + t.g / 2, rgt, GROUND)) { die(); break; }
+}
+if (state === 'play' && P.y + 26 > GROUND) { P.y = GROUND - 26; die(); }
+} else {
+deadT += dt;
+if (P.y + 26 < GROUND) { P.vy = Math.min(P.vy + 1500 * dt, 800); P.y += P.vy * dt; P.rot += 9 * dt; }
+else { P.y = GROUND - 26; P.vy = 0; }
+}
+parts.forEach(p => { p.t += dt; p.vy += (p.k === 'feather' ? 200 : 900) * dt; p.x += p.vx * dt; p.y += p.vy * dt; p.rot += p.vr * dt; });
+parts = parts.filter(p => p.t < p.life);
+pops.forEach(p => { p.t += dt; p.y -= (p.big ? 18 : 50) * dt; });
+pops = pops.filter(p => p.t < (p.big ? 1.5 : .8));
+shake *= Math.pow(.02, dt); flash = Math.max(0, flash - dt * 3);
+}
+function drawTower(t) {
+const l = t.x - TW / 2, top = t.gy - t.g / 2, bot = t.gy + t.g / 2, hh = 74;
+[[-20, top, true], [bot, GROUND, false]].forEach(([y1, y2, up]) => {
+if (y2 <= y1) return;
+ctx.save(); ctx.beginPath(); ctx.rect(l, y1, TW, y2 - y1); ctx.clip();
+ctx.fillStyle = '#7a4a2e'; ctx.fillRect(l, y1, TW, y2 - y1);
+let i = 0;
+if (up) for (let y = top - hh / 2; y > y1 - hh; y -= hh, i++) drawHead(t.x, y, TW - 6, { h: hh, fy: true, fx: i % 2 === 1, rot: Math.sin(time * 5 + t.wob + i) * .07 });
+else for (let y = bot + hh / 2; y < y2 + hh; y += hh, i++) drawHead(t.x, y, TW - 6, { h: hh, fx: i % 2 === 1, rot: Math.sin(time * 5 + t.wob + i) * .07 });
+ctx.fillStyle = 'rgba(0,0,0,.18)'; ctx.fillRect(l + TW - 8, y1, 8, y2 - y1);
+ctx.restore();
+});
+ctx.fillStyle = '#c98b5a'; rr(l - 6, top - 18, TW + 12, 18, 6); rr(l - 6, bot, TW + 12, 18, 6);
+ctx.fillStyle = 'rgba(255,255,255,.28)'; ctx.fillRect(l - 1, top - 15, TW + 2, 3); ctx.fillRect(l - 1, bot + 3, TW + 2, 3);
+}
+function drawPlayer() {
+const s = P.squash, sx = 1 + s * .25, sy = 1 - s * .2, wa = Math.sin(P.wing) * .7;
+ctx.save(); ctx.translate(P.x, P.y); ctx.rotate(P.rot);
+[-1, 1].forEach(d => {
+ctx.save(); ctx.translate(d * 16, 6); ctx.rotate(d * (-.3 + wa));
+ctx.fillStyle = '#fff'; ctx.strokeStyle = 'rgba(40,30,60,.35)'; ctx.lineWidth = 1.5;
+for (let f = 0; f < 3; f++) { ctx.beginPath(); ctx.ellipse(d * (16 + f * 4), -f * 5 + 4, 16 - f * 2, 6, d * (-.4 - f * .25), 0, 7); ctx.fill(); ctx.stroke(); }
+ctx.restore();
+});
+ctx.restore();
+drawHead(P.x, P.y, 46, { rot: P.rot, sx, sy, shades: score >= 10 });
+}
+function draw() {
+ctx.setTransform(scale, 0, 0, scale, 0, 0);
+if (shake > .3) ctx.translate(rand(-shake, shake), rand(-shake, shake));
+// lucht
+let g = ctx.createLinearGradient(0, 0, 0, HORIZON);
+g.addColorStop(0, '#355a8c'); g.addColorStop(.55, '#8fb0cf'); g.addColorStop(1, '#f7c48a');
+ctx.fillStyle = g; ctx.fillRect(-20, -20, W + 40, HORIZON + 20);
+// de zon is ook zijn hoofd (met zonnebril)
+const sunX = W * .68, sunY = HORIZON - 56 + Math.sin(time * .8) * 3;
+g = ctx.createRadialGradient(sunX, sunY, 10, sunX, sunY, 150);
+g.addColorStop(0, 'rgba(255,240,190,.95)'); g.addColorStop(.35, 'rgba(255,210,140,.45)'); g.addColorStop(1, 'rgba(255,200,120,0)');
+ctx.fillStyle = g; ctx.beginPath(); ctx.arc(sunX, sunY, 150, 0, 7); ctx.fill();
+ctx.save(); ctx.translate(sunX, sunY); ctx.rotate(time * .3); ctx.fillStyle = 'rgba(255,236,170,.4)';
+for (let i = 0; i < 12; i++) { ctx.rotate(Math.PI / 6); ctx.beginPath(); ctx.moveTo(-7, 50); ctx.lineTo(7, 50); ctx.lineTo(0, 92); ctx.fill(); }
+ctx.restore();
+drawHead(sunX, sunY, 62, { rot: Math.sin(time * 1.2) * .12, shades: true });
+// wolken met een kop erin
+clouds.forEach(c => {
+ctx.save(); ctx.translate(c.x, c.y); ctx.scale(c.s, c.s);
+drawHead(-6, -36, 26, { rot: Math.sin(time * 2 + c.y) * .25 });
+ctx.fillStyle = 'rgba(255,255,255,.93)';
+[[-30, 6, 20], [-8, 0, 26], [18, 4, 22], [36, 10, 15], [-46, 12, 13]].forEach(([x, y, r]) => { ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); });
+ctx.restore();
+});
+// zee
+g = ctx.createLinearGradient(0, HORIZON, 0, GROUND);
+g.addColorStop(0, '#7196b2'); g.addColorStop(1, '#1f4a68');
+ctx.fillStyle = g; ctx.fillRect(-20, HORIZON, W + 40, GROUND - HORIZON);
+for (let i = 0; i < 14; i++) {
+const y = HORIZON + 6 + i * 14, w = (42 - i * 1.5) + Math.sin(time * 3 + i) * 10;
+ctx.fillStyle = `rgba(255,230,170,${.5 - i * .03})`;
+ctx.fillRect(sunX - w / 2 + Math.sin(time * 2 + i * 1.3) * 6, y, w, 3);
+}
+ctx.strokeStyle = 'rgba(255,255,255,.15)'; ctx.lineWidth = 2;
+for (let i = 0; i < 6; i++) {
+const y = HORIZON + 30 + i * 34; ctx.beginPath();
+for (let x = -20; x <= W + 20; x += 20) { const yy = y + Math.sin((x + groundOff * .3 + i * 40) * .05 + time) * 3; x === -20 ? ctx.moveTo(x, yy) : ctx.lineTo(x, yy); }
+ctx.stroke();
+}
+// zwemmende koppen
+swimmers.forEach(s => {
+const k = .6 + (s.y - HORIZON) / (GROUND - HORIZON) * .7, by = s.y + Math.sin(time * 2 + s.ph) * 3;
+ctx.save(); ctx.beginPath(); ctx.rect(s.x - 40, by - 60, 80, 60); ctx.clip();
+drawHead(s.x, by - 4, 26 * k, { rot: Math.sin(time * 1.5 + s.ph) * .15 });
+ctx.restore();
+ctx.strokeStyle = 'rgba(255,255,255,.6)'; ctx.lineWidth = 2;
+ctx.beginPath(); ctx.ellipse(s.x, by, 18 * k, 4 * k, 0, 0, 7); ctx.stroke();
+});
+// torens van koppen
+towers.forEach(drawTower);
+// strand
+ctx.fillStyle = '#e4d3ad'; ctx.fillRect(-20, GROUND, W + 40, H - GROUND + 20);
+ctx.fillStyle = '#a98457'; ctx.fillRect(-20, GROUND, W + 40, 8);
+const off = groundOff % 60; ctx.fillStyle = 'rgba(120,95,60,.35)';
+for (let x = -off - 60; x < W + 60; x += 60) {
+ctx.beginPath(); ctx.ellipse(x + 15, GROUND + 32, 10, 5, 0, 0, 7); ctx.fill();
+ctx.beginPath(); ctx.ellipse(x + 44, GROUND + 62, 7, 4, 0, 0, 7); ctx.fill();
+}
+// deeltjes
+parts.forEach(p => {
+const a = 1 - p.t / p.life;
+if (p.k === 'head') drawHead(p.x, p.y, p.w, { rot: p.rot, a });
+else { ctx.save(); ctx.globalAlpha = a; ctx.translate(p.x, p.y); ctx.rotate(p.rot); ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.ellipse(0, 0, 7, 3, 0, 0, 7); ctx.fill(); ctx.restore(); }
+});
+drawPlayer();
+// score en geluidsknop
+if (state !== 'start') txt(String(score), W / 2, 80, 64, '#fff');
+ctx.fillStyle = 'rgba(20,15,40,.35)'; ctx.beginPath(); ctx.arc(W - 34, 34, 20, 0, 7); ctx.fill();
+ctx.font = '20px system-ui, sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#fff';
+ctx.fillText(muted ? '🔇' : '🔊', W - 34, 35);
+pops.forEach(p => {
+const life = p.big ? 1.5 : .8, a = 1 - Math.max(0, (p.t - life * .6) / (life * .4)), sc = Math.min(1, p.t * 8);
+ctx.save(); ctx.globalAlpha = a; ctx.translate(p.x, p.y); ctx.scale(sc, sc); txt(p.text, 0, 0, p.size, p.col); ctx.restore();
+});
+if (state === 'start') {
+const ty = 150, size = 52, hw = 40;
+ctx.font = `900 ${size}px "Arial Black", Impact, system-ui, sans-serif`;
+const wa = ctx.measureText('K').width, wb = ctx.measureText('PVLUCHT').width;
+let x = W / 2 - (wa + hw + 8 + wb) / 2;
+txt('K', x, ty, size, '#ffd23f', 'left');
+drawHead(x + wa + 4 + hw / 2, ty, hw, { rot: Math.sin(time * 4) * .3 });
+txt('PVLUCHT', x + wa + hw + 8, ty, size, '#ffd23f', 'left');
+txt('Vlieg met je kop tussen de koppen door', W / 2, ty + 48, 16, '#fff');
+if (best) txt('Record: ' + best, W / 2, ty + 80, 20, '#fff');
+if (Math.sin(time * 5) > -.4) txt('Tik, klik of spatie', W / 2, GROUND - 60, 24, '#fff');
+}
+if (state === 'dead' && deadT > .35) {
+const k = Math.min(1, (deadT - .35) * 4), py = H * .38 + (1 - k) * 60;
+ctx.save(); ctx.globalAlpha = k;
+ctx.fillStyle = 'rgba(30,20,50,.8)'; rr(40, py - 120, W - 80, 250, 22);
+txt(deathLine, W / 2, py - 82, 28, '#ff6b6b');
+drawHead(W / 2, py - 10, 66, { rot: Math.sin(time * 6) * .25, sy: 1 + Math.sin(time * 10) * .05 });
+for (let i = 0; i < 3; i++) { const a = time * 4 + i * 2.1; txt('★', W / 2 + Math.cos(a) * 48, py - 58 + Math.sin(a) * 10, 18, '#ffd23f'); }
+txt('Score ' + score + '    Record ' + best, W / 2, py + 62, 22, '#fff');
+txt(rankLine(score), W / 2, py + 94, 17, '#ffd23f');
+if (newBest) txt('NIEUW RECORD!', W / 2, py - 150, 28, '#ffd23f');
+if (deadT > .7 && Math.sin(time * 5) > -.4) txt('Tik om opnieuw', W / 2, py + 165, 24, '#fff');
+ctx.restore();
+}
+if (flash > 0) { ctx.fillStyle = `rgba(255,255,255,${flash * .7})`; ctx.fillRect(-20, -20, W + 40, H + 40); }
+}
+let last = performance.now();
+function loop(now) {
+const dt = Math.min(.033, (now - last) / 1000); last = now;
+update(dt); draw(); requestAnimationFrame(loop);
+}
+requestAnimationFrame(loop);
+</script>
+</body>
+</html>
